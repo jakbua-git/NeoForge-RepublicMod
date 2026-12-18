@@ -1,5 +1,6 @@
 package net.acaer.RepublicMod;
 
+import net.acaer.RepublicMod.item.ModItems;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -33,7 +34,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 @Mod(RepublicMod.MODID)
 public class RepublicMod {
     // Define mod id in a common place for everything to reference
-    public static final String MODID = "RooTech";
+    public static final String MODID = "rootech";
     // Directly reference a slf4j logger
     public static final Logger LOGGER = LogUtils.getLogger();
     // Create a Deferred Register to hold Blocks which will all be registered under the "examplemod" namespace
@@ -79,6 +80,8 @@ public class RepublicMod {
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
 
+        ModItems.register(modEventBus);
+
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
 
@@ -101,8 +104,8 @@ public class RepublicMod {
 
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-        if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
-            event.accept(EXAMPLE_BLOCK_ITEM);
+        if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+            event.accept(ModItems.TIN);
         }
     }
 
