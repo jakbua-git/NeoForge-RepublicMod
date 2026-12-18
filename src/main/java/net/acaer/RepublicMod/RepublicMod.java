@@ -105,14 +105,15 @@ public class RepublicMod {
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
-            event.accept(ModItems.DUST_IRON);
-            event.accept(ModItems.INGOT_TIN);
-            event.accept(ModItems.DUST_ALUMINIUM);
-            event.accept(ModItems.INGOT_ALUMINIUM);
-            event.accept(ModItems.DUST_STEEL);
-            event.accept(ModItems.INGOT_STEEL);
-            event.accept(ModItems.DUST_BAUXITE);
             event.accept(ModItems.CLUMP_BAUXITE);
+            event.accept(ModItems.DUST_ALUMINIUM);
+            event.accept(ModItems.DUST_BAUXITE);
+            event.accept(ModItems.DUST_IRON);
+            event.accept(ModItems.DUST_STEEL);
+            event.accept(ModItems.DUST_TIN);
+            event.accept(ModItems.INGOT_ALUMINIUM);
+            event.accept(ModItems.INGOT_STEEL);
+            event.accept(ModItems.INGOT_TIN);
         }
     }
 
