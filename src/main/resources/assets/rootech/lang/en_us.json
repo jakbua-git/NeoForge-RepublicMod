@@ -11,5 +11,6 @@
   "examplemod.configuration.magicNumberIntroduction": "Magic Number Text",
   "examplemod.configuration.magicNumber": "Magic Number",
 
-  "item.rootech.tin": "Tin"
+  "item.rootech.ingot_tin": "Tin Ingot",
+  "item.rootech.ingot_steel": "Steel Ingot"
 }

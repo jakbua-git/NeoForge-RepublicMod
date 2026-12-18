@@ -10,20 +10,18 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(RepublicMod.MODID);
 
+    public static final DeferredItem<Item> DUST_IRON = registerItem("dust_iron");
 
     public static final DeferredItem<Item> CLUMP_BAUXITE = registerItem("clump_bauxite");
     public static final DeferredItem<Item> DUST_BAUXITE = registerItem("dust_bauxite");
 
     public static final DeferredItem<Item> DUST_ALUMINIUM = registerItem("dust_aluminium");
+    public static final DeferredItem<Item> INGOT_ALUMINIUM = registerItem("ingot_aluminium");
 
     public static final DeferredItem<Item> DUST_STEEL = registerItem("dust_steel");
     public static final DeferredItem<Item> INGOT_STEEL = registerItem("ingot_steel");
 
-
-
     public static final DeferredItem<Item> INGOT_TIN = registerItem("ingot_tin");
-
-
 
     private static DeferredItem<Item> registerItem(String name) {
         return ITEMS.register(name, () -> new Item(new Item.Properties()));

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "tutorialmod:item/ingot_tin"
+    "layer0": "rootech:item/ingot_tin"
   }
 }
