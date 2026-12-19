@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "rootech:item/ingot_aluminium"
+    "model": "rootech:item/tin_ingot"
   }
 }

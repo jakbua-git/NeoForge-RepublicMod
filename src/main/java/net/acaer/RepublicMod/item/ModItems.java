@@ -10,19 +10,19 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(RepublicMod.MODID);
 
-    public static final DeferredItem<Item> DUST_IRON = registerItem("dust_iron");
+    public static final DeferredItem<Item> IRON_DUST = registerItem("iron_dust");
 
-    public static final DeferredItem<Item> CLUMP_BAUXITE = registerItem("clump_bauxite");
-    public static final DeferredItem<Item> DUST_BAUXITE = registerItem("dust_bauxite");
+    public static final DeferredItem<Item> BAUXITE_CLUMP = registerItem("bauxite_clump");
+    public static final DeferredItem<Item> BAUXITE_DUST = registerItem("bauxite_dust");
 
-    public static final DeferredItem<Item> DUST_ALUMINIUM = registerItem("dust_aluminium");
-    public static final DeferredItem<Item> INGOT_ALUMINIUM = registerItem("ingot_aluminium");
+    public static final DeferredItem<Item> ALUMINIUM_DUST = registerItem("aluminium_dust");
+    public static final DeferredItem<Item> ALUMINIUM_INGOT = registerItem("aluminium_ingot");
 
-    public static final DeferredItem<Item> DUST_STEEL = registerItem("dust_steel");
-    public static final DeferredItem<Item> INGOT_STEEL = registerItem("ingot_steel");
+    public static final DeferredItem<Item> STEEL_DUST = registerItem("steel_dust");
+    public static final DeferredItem<Item> STEEL_INGOT = registerItem("steel_ingot");
 
-    public static final DeferredItem<Item> DUST_TIN = registerItem("dust_tin");
-    public static final DeferredItem<Item> INGOT_TIN = registerItem("ingot_tin");
+    public static final DeferredItem<Item> TIN_DUST = registerItem("tin_dust");
+    public static final DeferredItem<Item> TIN_INGOT = registerItem("tin_ingot");
 
     private static DeferredItem<Item> registerItem(String name) {
         return ITEMS.registerItem(name, Item::new);

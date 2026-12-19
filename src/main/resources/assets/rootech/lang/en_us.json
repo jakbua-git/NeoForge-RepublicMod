@@ -11,13 +11,15 @@
   "examplemod.configuration.magicNumberIntroduction": "Magic Number Text",
   "examplemod.configuration.magicNumber": "Magic Number",
 
-  "item.rootech.clump_bauxite": "Bauxite Clump",
-  "item.rootech.dust_aluminium": "Aluminium Dust",
-  "item.rootech.dust_bauxite": "Bauxite Dust",
-  "item.rootech.dust_iron": "Iron Dust",
-  "item.rootech.dust_steel": "Steel Dust",
-  "item.rootech.dust_tin": "Tin Dust",
-  "item.rootech.ingot_aluminium": "Aluminium Ingot",
-  "item.rootech.ingot_steel": "Steel Ingot",
-  "item.rootech.ingot_tin": "Tin Ingot"
+  "item.rootech.aluminium_ingot": "Aluminium Ingot",
+  "item.rootech.aluminium_dust": "Aluminium Dust",
+  "item.rootech.bauxite_clump": "Bauxite Clump",
+  "item.rootech.bauxite_dust": "Bauxite Dust",
+  "item.rootech.iron_dust": "Iron Dust",
+  "item.rootech.steel_dust": "Steel Dust",
+  "item.rootech.tin_dust": "Tin Dust",
+  "item.rootech.steel_ingot": "Steel Ingot",
+  "item.rootech.tin_ingot": "Tin Ingot",
+
+  "block.rootech.tin_ore": "Tin Ore"
 }

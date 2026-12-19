@@ -1,5 +1,6 @@
 package net.acaer.RepublicMod;
 
+import net.acaer.RepublicMod.block.ModBlocks;
 import net.acaer.RepublicMod.item.ModItems;
 import org.slf4j.Logger;
 
@@ -81,6 +82,7 @@ public class RepublicMod {
         NeoForge.EVENT_BUS.register(this);
 
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
@@ -105,15 +107,21 @@ public class RepublicMod {
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
-            event.accept(ModItems.CLUMP_BAUXITE);
-            event.accept(ModItems.DUST_ALUMINIUM);
-            event.accept(ModItems.DUST_BAUXITE);
-            event.accept(ModItems.DUST_IRON);
-            event.accept(ModItems.DUST_STEEL);
-            event.accept(ModItems.DUST_TIN);
-            event.accept(ModItems.INGOT_ALUMINIUM);
-            event.accept(ModItems.INGOT_STEEL);
-            event.accept(ModItems.INGOT_TIN);
+            event.accept(ModItems.BAUXITE_CLUMP);
+
+            event.accept(ModItems.ALUMINIUM_DUST);
+            event.accept(ModItems.BAUXITE_DUST);
+            event.accept(ModItems.IRON_DUST);
+            event.accept(ModItems.STEEL_DUST);
+            event.accept(ModItems.TIN_DUST);
+
+            event.accept(ModItems.ALUMINIUM_INGOT);
+            event.accept(ModItems.STEEL_INGOT);
+            event.accept(ModItems.TIN_INGOT);
+        }
+
+        if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
+            event.accept(ModBlocks.TIN_ORE);
         }
     }
 

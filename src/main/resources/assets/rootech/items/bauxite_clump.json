@@ -1,6 +1,6 @@
 {
 "model": {
   "type": "minecraft:model",
-  "model": "rootech:item/clump_bauxite"
+  "model": "rootech:item/bauxite_clump"
   }
 }

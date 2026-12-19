@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "rootech:item/ingot_aluminium"
+    "layer0": "rootech:item/aluminium_dust"
   }
 }

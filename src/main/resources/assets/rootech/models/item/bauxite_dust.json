@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "rootech:item/ingot_steel"
+    "layer0": "rootech:item/bauxite_dust"
   }
 }
