@@ -19,7 +19,7 @@ public class ModCreativeModeTabs {
                     .title(Component.translatable("creativetab.rootech.rootech_items"))
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(ModItems.ALUMINIUM_DUST);
-                        output.accept(ModItems.ALUMINIUM_INGOT;
+                        output.accept(ModItems.ALUMINIUM_INGOT);
                     }).build());
 
     public static void register(IEventBus eventBus) {
