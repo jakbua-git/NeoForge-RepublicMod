@@ -53,6 +53,9 @@ public class ModBlocks {
     public static final DeferredBlock<MachineBlock> MACERATOR =
             registerBlock("macerator", MachineBlock::new, ModBlocks::metalProperties);
 
+    public static final DeferredBlock<MachineBlock> MACHINE_BLOCK =
+            registerBlock("machine_block", MachineBlock::new, ModBlocks::metalProperties);
+
     private static <T extends Block> DeferredBlock<T> registerBlock(
             String name,
             Function<BlockBehaviour.Properties, T> factory,

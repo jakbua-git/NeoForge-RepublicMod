@@ -2,10 +2,11 @@
   "parent": "minecraft:block/cube",
   "textures": {
     "particle": "rootech:block/machine_block_side",
-    "up": "rootech:block/machine_block_top",
+    "up": "rootech:block/machine_block_vent",
     "down": "rootech:block/machine_block_bottom",
+    "north": "rootech:block/machine_block_side",
     "east": "rootech:block/machine_block_side",
     "west": "rootech:block/machine_block_side",
-    "south": "rootech:block/machine_block_side"
+    "south": "rootech:block/machine_block_plug"
   }
 }

@@ -33,5 +33,6 @@
   "block.rootech.aluminium_block": "Block of Aluminium",
 
   "block.rootech.iron_furnace": "Iron Furnace",
-  "block.rootech.macerator": "Macerator"
+  "block.rootech.macerator": "Macerator",
+  "block.rootech.machine_block": "Machine Block"
 }

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "rootech:block/machine_block"
+    }
+  }
+}

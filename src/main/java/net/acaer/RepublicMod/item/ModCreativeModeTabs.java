@@ -4,6 +4,7 @@ import net.acaer.RepublicMod.RepublicMod;
 import net.acaer.RepublicMod.block.ModBlocks;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.IEventBus;
@@ -36,6 +37,8 @@ public class ModCreativeModeTabs {
 
     public static final Supplier<CreativeModeTab> ROOTECH_BLOCK_TAB = CREATIVE_MODE_TAB.register("rootech_blocks_tab",
             () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModBlocks.STEEL_BLOCK.get()))
+                    .withTabsBefore(Identifier.fromNamespaceAndPath(
+                            RepublicMod.MODID, "rootech_items_tab"))
                     .title(Component.translatable("creativetab.rootech.rootech_blocks"))
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(ModBlocks.ALUMINIUM_BLOCK);
@@ -43,6 +46,9 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.TIN_BLOCK);
                         output.accept(ModBlocks.TIN_ORE);
                         output.accept(ModBlocks.BAUXITE_ORE);
+                        output.accept(ModBlocks.IRON_FURNACE);
+                        output.accept(ModBlocks.MACERATOR);
+                        output.accept(ModBlocks.MACHINE_BLOCK);
                     }).build());
 
     public static void register(IEventBus eventBus) {
