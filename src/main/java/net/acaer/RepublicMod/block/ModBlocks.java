@@ -45,6 +45,14 @@ public class ModBlocks {
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE));
 
+    public static final DeferredBlock<IronFurnaceBlock> IRON_FURNACE =
+            registerBlock("iron_furnace",
+                    IronFurnaceBlock::new,
+                    ModBlocks::metalProperties);
+
+    public static final DeferredBlock<MachineBlock> MACERATOR =
+            registerBlock("macerator", MachineBlock::new, ModBlocks::metalProperties);
+
     private static <T extends Block> DeferredBlock<T> registerBlock(
             String name,
             Function<BlockBehaviour.Properties, T> factory,
@@ -60,5 +68,6 @@ public class ModBlocks {
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);
+        ModBlockEntities.register(eventBus);
     }
 }

@@ -1,0 +1,6 @@
+{
+  "parent": "rootech:block/machine_block",
+  "textures": {
+    "north": "rootech:block/iron_furnace_front_on"
+  }
+}

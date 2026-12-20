@@ -30,5 +30,8 @@
   "block.rootech.tin_ore": "Tin Ore",
   "block.rootech.tin_block": "Block of Tin",
   "block.rootech.steel_block": "Block of Steel",
-  "block.rootech.aluminium_block": "Block of Aluminium"
+  "block.rootech.aluminium_block": "Block of Aluminium",
+
+  "block.rootech.iron_furnace": "Iron Furnace",
+  "block.rootech.macerator": "Macerator"
 }
