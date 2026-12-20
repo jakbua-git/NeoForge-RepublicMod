@@ -122,6 +122,9 @@ public class RepublicMod {
 
         if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
             event.accept(ModBlocks.TIN_ORE);
+            event.accept(ModBlocks.TIN_BLOCK);
+            event.accept(ModBlocks.STEEL_BLOCK);
+            event.accept(ModBlocks.ALUMINIUM_BLOCK);
         }
     }
 
