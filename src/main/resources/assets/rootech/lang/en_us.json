@@ -21,5 +21,8 @@
   "item.rootech.steel_ingot": "Steel Ingot",
   "item.rootech.tin_ingot": "Tin Ingot",
 
-  "block.rootech.tin_ore": "Tin Ore"
+  "block.rootech.tin_ore": "Tin Ore",
+  "block.rootech.tin_block": "Block of Tin",
+  "block.rootech.steel_block": "Block of Steel",
+  "block.rootech.aluminium_block": "Block of Aluminium"
 }

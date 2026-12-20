@@ -2,9 +2,11 @@ package net.acaer.RepublicMod.block;
 
 import net.acaer.RepublicMod.RepublicMod;
 import net.acaer.RepublicMod.item.ModItems;
+import net.minecraft.util.valueproviders.ConstantInt;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;
@@ -25,16 +27,15 @@ public class ModBlocks {
     }
 
     public static final DeferredBlock<Block> STEEL_BLOCK = registerBlock("steel_block", Block::new, ModBlocks::metalProperties);
-
     public static final DeferredBlock<Block> TIN_BLOCK = registerBlock("tin_block", Block::new, ModBlocks::metalProperties);
-
     public static final DeferredBlock<Block> ALUMINIUM_BLOCK = registerBlock("aluminium_block", Block::new, ModBlocks::metalProperties);
 
-    public static final DeferredBlock<Block> TIN_ORE = registerBlock("tin_ore", Block::new,
-            () -> BlockBehaviour.Properties.of()
-                    .strength(4.5f, 3f)
-                    .requiresCorrectToolForDrops()
-                    .sound(SoundType.STONE));
+    public static final DeferredBlock<Block> TIN_ORE = registerBlock("tin_ore",
+                properties -> new DropExperienceBlock(ConstantInt.of(0), properties),
+                () -> BlockBehaviour.Properties.of()
+                        .strength(4.5f, 3f)
+                        .requiresCorrectToolForDrops()
+                        .sound(SoundType.STONE));
 
 
     private static <T extends Block> DeferredBlock<T> registerBlock(

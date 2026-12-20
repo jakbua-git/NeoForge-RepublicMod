@@ -1,6 +1,7 @@
 package net.acaer.RepublicMod;
 
 import net.acaer.RepublicMod.block.ModBlocks;
+import net.acaer.RepublicMod.item.ModCreativeModeTabs;
 import net.acaer.RepublicMod.item.ModItems;
 import org.slf4j.Logger;
 
@@ -81,6 +82,8 @@ public class RepublicMod {
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
 
+        ModCreativeModeTabs.register(modEventBus);
+
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
 
@@ -122,6 +125,9 @@ public class RepublicMod {
 
         if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
             event.accept(ModBlocks.TIN_ORE);
+            event.accept(ModBlocks.TIN_BLOCK);
+            event.accept(ModBlocks.STEEL_BLOCK);
+            event.accept(ModBlocks.ALUMINIUM_BLOCK);
         }
     }
 
