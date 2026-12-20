@@ -1,0 +1,6 @@
+{
+  "parent": "rootech:block/machine_block",
+  "textures": {
+    "north": "rootech:block/macerator_front"
+  }
+}

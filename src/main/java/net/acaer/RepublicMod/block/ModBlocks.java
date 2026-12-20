@@ -38,6 +38,12 @@ public class ModBlocks {
                         .sound(SoundType.STONE));
 
 
+    public static final DeferredBlock<MachineBlock> IRON_FURNACE =
+            registerBlock("iron_furnace", MachineBlock::new, ModBlocks::metalProperties);
+
+    public static final DeferredBlock<MachineBlock> MACERATOR =
+            registerBlock("macerator", MachineBlock::new, ModBlocks::metalProperties);
+
     private static <T extends Block> DeferredBlock<T> registerBlock(
             String name,
             Function<BlockBehaviour.Properties, T> factory,

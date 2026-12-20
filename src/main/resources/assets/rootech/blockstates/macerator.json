@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,lit=false": { "model": "rootech:block/macerator" },
+    "facing=east,lit=false": { "model": "rootech:block/macerator", "y": 90 },
+    "facing=south,lit=false": { "model": "rootech:block/macerator", "y": 180 },
+    "facing=west,lit=false": { "model": "rootech:block/macerator", "y": 270 },
+    "facing=north,lit=true": { "model": "rootech:block/macerator_on" },
+    "facing=east,lit=true": { "model": "rootech:block/macerator_on", "y": 90 },
+    "facing=south,lit=true": { "model": "rootech:block/macerator_on", "y": 180 },
+    "facing=west,lit=true": { "model": "rootech:block/macerator_on", "y": 270 }
+  }
+}
