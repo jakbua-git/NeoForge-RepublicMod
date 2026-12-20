@@ -1,6 +1,7 @@
 package net.acaer.RepublicMod.item;
 
 import net.acaer.RepublicMod.RepublicMod;
+import net.acaer.RepublicMod.block.ModBlocks;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
@@ -18,8 +19,30 @@ public class ModCreativeModeTabs {
             () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.BAUXITE_CLUMP.get()))
                     .title(Component.translatable("creativetab.rootech.rootech_items"))
                     .displayItems((itemDisplayParameters, output) -> {
+                        output.accept(ModItems.BAUXITE_CLUMP);
+
                         output.accept(ModItems.ALUMINIUM_DUST);
+                        output.accept(ModItems.BAUXITE_DUST);
+                        output.accept(ModItems.IRON_DUST);
+                        output.accept(ModItems.STEEL_DUST);
+                        output.accept(ModItems.TIN_DUST);
+                        output.accept(ModItems.GOLD_DUST);
+                        output.accept(ModItems.COPPER_DUST);
+
                         output.accept(ModItems.ALUMINIUM_INGOT);
+                        output.accept(ModItems.STEEL_INGOT);
+                        output.accept(ModItems.TIN_INGOT);
+                    }).build());
+
+    public static final Supplier<CreativeModeTab> ROOTECH_BLOCK_TAB = CREATIVE_MODE_TAB.register("rootech_blocks_tab",
+            () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModBlocks.STEEL_BLOCK.get()))
+                    .title(Component.translatable("creativetab.rootech.rootech_blocks"))
+                    .displayItems((itemDisplayParameters, output) -> {
+                        output.accept(ModBlocks.ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.STEEL_BLOCK);
+                        output.accept(ModBlocks.TIN_BLOCK);
+                        output.accept(ModBlocks.TIN_ORE);
+                        output.accept(ModBlocks.BAUXITE_ORE);
                     }).build());
 
     public static void register(IEventBus eventBus) {

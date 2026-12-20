@@ -11,6 +11,8 @@ public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(RepublicMod.MODID);
 
     public static final DeferredItem<Item> IRON_DUST = registerItem("iron_dust");
+    public static final DeferredItem<Item> COPPER_DUST = registerItem("copper_dust");
+    public static final DeferredItem<Item> GOLD_DUST = registerItem("gold_dust");
 
     public static final DeferredItem<Item> BAUXITE_CLUMP = registerItem("bauxite_clump");
     public static final DeferredItem<Item> BAUXITE_DUST = registerItem("bauxite_dust");
@@ -23,6 +25,8 @@ public class ModItems {
 
     public static final DeferredItem<Item> TIN_DUST = registerItem("tin_dust");
     public static final DeferredItem<Item> TIN_INGOT = registerItem("tin_ingot");
+
+    public static final DeferredItem<Item> GOLD_PLATE = registerItem("gold_plate");
 
     private static DeferredItem<Item> registerItem(String name) {
         return ITEMS.registerItem(name, Item::new);

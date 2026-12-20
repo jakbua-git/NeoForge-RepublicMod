@@ -38,6 +38,13 @@ public class ModBlocks {
                         .sound(SoundType.STONE));
 
 
+    public static final DeferredBlock<Block> BAUXITE_ORE = registerBlock("bauxite_ore",
+                properties -> new DropExperienceBlock(ConstantInt.of(0), properties),
+            () -> BlockBehaviour.Properties.of()
+                    .strength(4.5f, 3f)
+                    .requiresCorrectToolForDrops()
+                    .sound(SoundType.STONE));
+
     private static <T extends Block> DeferredBlock<T> registerBlock(
             String name,
             Function<BlockBehaviour.Properties, T> factory,
