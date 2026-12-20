@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": [
+    "rootech:steel_dust"
+  ],
+  "result": {
+    "count": 1,
+    "id": "rootech:steel_ingot"
+  },
+  "experience": 0,
+  "cookingtime": 200
+}
