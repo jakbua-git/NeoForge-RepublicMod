@@ -17,12 +17,18 @@ public class ModItems {
     public static final DeferredItem<Item> BAUXITE_CLUMP = registerItem("bauxite_clump");
     public static final DeferredItem<Item> BAUXITE_DUST = registerItem("bauxite_dust");
 
+
+    public static final DeferredItem<Item> ALUMINIUM_NUGGET = registerItem("aluminium_nugget");
     public static final DeferredItem<Item> ALUMINIUM_DUST = registerItem("aluminium_dust");
     public static final DeferredItem<Item> ALUMINIUM_INGOT = registerItem("aluminium_ingot");
 
+    public static final DeferredItem<Item> STEEL_NUGGET = registerItem("steel_nugget");
     public static final DeferredItem<Item> STEEL_DUST = registerItem("steel_dust");
     public static final DeferredItem<Item> STEEL_INGOT = registerItem("steel_ingot");
 
+
+    public static final DeferredItem<Item> TIN_RAW = registerItem("tin_raw");
+    public static final DeferredItem<Item> TIN_NUGGET = registerItem("tin_nugget");
     public static final DeferredItem<Item> TIN_DUST = registerItem("tin_dust");
     public static final DeferredItem<Item> TIN_INGOT = registerItem("tin_ingot");
 

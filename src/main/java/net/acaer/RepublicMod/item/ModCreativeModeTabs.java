@@ -21,6 +21,7 @@ public class ModCreativeModeTabs {
                     .title(Component.translatable("creativetab.rootech.rootech_items"))
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(ModItems.BAUXITE_CLUMP);
+                        output.accept(ModItems.TIN_RAW);
 
                         output.accept(ModItems.ALUMINIUM_DUST);
                         output.accept(ModItems.BAUXITE_DUST);
@@ -29,6 +30,10 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.TIN_DUST);
                         output.accept(ModItems.GOLD_DUST);
                         output.accept(ModItems.COPPER_DUST);
+
+                        output.accept((ModItems.ALUMINIUM_NUGGET));
+                        output.accept((ModItems.STEEL_NUGGET));
+                        output.accept((ModItems.TIN_NUGGET));
 
                         output.accept(ModItems.ALUMINIUM_INGOT);
                         output.accept(ModItems.STEEL_INGOT);
