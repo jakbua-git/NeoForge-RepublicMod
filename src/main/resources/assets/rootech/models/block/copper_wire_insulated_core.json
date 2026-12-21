@@ -1,0 +1,21 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "wire": "rootech:block/copper_wire_insulated",
+    "particle": "rootech:block/copper_wire_insulated"
+  },
+  "elements": [
+    {
+      "from": [6.5, 6.5, 6.5],
+      "to": [9.5, 9.5, 9.5],
+      "faces": {
+        "north": {"uv": [2, 6.5, 5, 9.5], "texture": "#wire"},
+        "south": {"uv": [2, 6.5, 5, 9.5], "texture": "#wire"},
+        "east":  {"uv": [2, 6.5, 5, 9.5], "texture": "#wire"},
+        "west":  {"uv": [2, 6.5, 5, 9.5], "texture": "#wire"},
+        "up":    {"uv": [2, 6.5, 5, 9.5], "texture": "#wire"},
+        "down":  {"uv": [2, 6.5, 5, 9.5], "texture": "#wire"}
+      }
+    }
+  ]
+}

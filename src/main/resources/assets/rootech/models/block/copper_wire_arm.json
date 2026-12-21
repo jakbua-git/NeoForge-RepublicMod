@@ -1,0 +1,16 @@
+{
+  "parent": "rootech:block/copper_wire_core",
+  "elements": [
+    {
+      "from": [7, 9, 7],
+      "to": [9, 16, 9],
+      "faces": {
+        "north": {"uv": [2, 0, 4, 7], "texture": "#wire"},
+        "south": {"uv": [2, 0, 4, 7], "texture": "#wire"},
+        "east":  {"uv": [2, 0, 4, 7], "texture": "#wire"},
+        "west":  {"uv": [2, 0, 4, 7], "texture": "#wire"},
+        "up":    {"uv": [10, 6, 12, 8], "texture": "#wire"}
+      }
+    }
+  ]
+}

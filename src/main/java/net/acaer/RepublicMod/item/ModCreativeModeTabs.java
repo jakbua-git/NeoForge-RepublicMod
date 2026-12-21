@@ -38,6 +38,9 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.ALUMINIUM_INGOT);
                         output.accept(ModItems.STEEL_INGOT);
                         output.accept(ModItems.TIN_INGOT);
+
+                        output.accept(ModBlocks.COPPER_WIRE);
+                        output.accept(ModBlocks.COPPER_WIRE_INSULATED);
                     }).build());
 
     public static final Supplier<CreativeModeTab> ROOTECH_BLOCK_TAB = CREATIVE_MODE_TAB.register("rootech_blocks_tab",

@@ -1,0 +1,16 @@
+{
+  "parent": "rootech:block/copper_wire_insulated_core",
+  "elements": [
+    {
+      "from": [6.5, 9.5, 6.5],
+      "to": [9.5, 16, 9.5],
+      "faces": {
+        "north": {"uv": [2, 0, 5, 6.5], "texture": "#wire"},
+        "south": {"uv": [2, 0, 5, 6.5], "texture": "#wire"},
+        "east":  {"uv": [2, 0, 5, 6.5], "texture": "#wire"},
+        "west":  {"uv": [2, 0, 5, 6.5], "texture": "#wire"},
+        "up":    {"uv": [10, 6, 13, 9], "texture": "#wire"}
+      }
+    }
+  ]
+}

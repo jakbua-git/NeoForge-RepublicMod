@@ -42,6 +42,8 @@
   "block.rootech.rubber_planks": "Rubber Planks",
   "block.rootech.rubber_leaves": "Rubber Leaves",
 
+  "block.rootech.copper_wire": "Copper Wire",
+  "block.rootech.copper_wire_insulated": "Insulated Copper Wire",
   "block.rootech.iron_furnace": "Iron Furnace",
   "block.rootech.macerator": "Macerator",
   "block.rootech.machine_block": "Machine Block"

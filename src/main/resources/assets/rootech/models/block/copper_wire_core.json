@@ -1,0 +1,21 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "wire": "rootech:block/copper_wire",
+    "particle": "rootech:block/copper_wire"
+  },
+  "elements": [
+    {
+      "from": [7, 7, 7],
+      "to": [9, 9, 9],
+      "faces": {
+        "north": {"uv": [2, 7, 4, 9], "texture": "#wire"},
+        "south": {"uv": [2, 7, 4, 9], "texture": "#wire"},
+        "east":  {"uv": [2, 7, 4, 9], "texture": "#wire"},
+        "west":  {"uv": [2, 7, 4, 9], "texture": "#wire"},
+        "up":    {"uv": [2, 7, 4, 9], "texture": "#wire"},
+        "down":  {"uv": [2, 7, 4, 9], "texture": "#wire"}
+      }
+    }
+  ]
+}

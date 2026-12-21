@@ -1,0 +1,223 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "OR": [
+          {
+            "up": "false",
+            "down": "false",
+            "north": "false",
+            "south": "false",
+            "east": "false",
+            "west": "false"
+          },
+          {
+            "up": "true",
+            "down": "true"
+          },
+          {
+            "up": "true",
+            "north": "true"
+          },
+          {
+            "up": "true",
+            "south": "true"
+          },
+          {
+            "up": "true",
+            "east": "true"
+          },
+          {
+            "up": "true",
+            "west": "true"
+          },
+          {
+            "down": "true",
+            "north": "true"
+          },
+          {
+            "down": "true",
+            "south": "true"
+          },
+          {
+            "down": "true",
+            "east": "true"
+          },
+          {
+            "down": "true",
+            "west": "true"
+          },
+          {
+            "north": "true",
+            "south": "true"
+          },
+          {
+            "north": "true",
+            "east": "true"
+          },
+          {
+            "north": "true",
+            "west": "true"
+          },
+          {
+            "south": "true",
+            "east": "true"
+          },
+          {
+            "south": "true",
+            "west": "true"
+          },
+          {
+            "east": "true",
+            "west": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rootech:block/copper_wire_insulated_core"
+      }
+    },
+    {
+      "when": {
+        "up": "true",
+        "down": "false",
+        "north": "false",
+        "south": "false",
+        "east": "false",
+        "west": "false"
+      },
+      "apply": {
+        "model": "rootech:block/copper_wire_insulated_core_end"
+      }
+    },
+    {
+      "when": {
+        "up": "false",
+        "down": "true",
+        "north": "false",
+        "south": "false",
+        "east": "false",
+        "west": "false"
+      },
+      "apply": {
+        "model": "rootech:block/copper_wire_insulated_core_end",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "up": "false",
+        "down": "false",
+        "north": "true",
+        "south": "false",
+        "east": "false",
+        "west": "false"
+      },
+      "apply": {
+        "model": "rootech:block/copper_wire_insulated_core_end",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "up": "false",
+        "down": "false",
+        "north": "false",
+        "south": "true",
+        "east": "false",
+        "west": "false"
+      },
+      "apply": {
+        "model": "rootech:block/copper_wire_insulated_core_end",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "up": "false",
+        "down": "false",
+        "north": "false",
+        "south": "false",
+        "east": "true",
+        "west": "false"
+      },
+      "apply": {
+        "model": "rootech:block/copper_wire_insulated_core_end",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "up": "false",
+        "down": "false",
+        "north": "false",
+        "south": "false",
+        "east": "false",
+        "west": "true"
+      },
+      "apply": {
+        "model": "rootech:block/copper_wire_insulated_core_end",
+        "x": 90,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "up": "true"
+      },
+      "apply": {
+        "model": "rootech:block/copper_wire_insulated_arm"
+      }
+    },
+    {
+      "when": {
+        "down": "true"
+      },
+      "apply": {
+        "model": "rootech:block/copper_wire_insulated_arm",
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "north": "true"
+      },
+      "apply": {
+        "model": "rootech:block/copper_wire_insulated_arm",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "south": "true"
+      },
+      "apply": {
+        "model": "rootech:block/copper_wire_insulated_arm",
+        "x": 90,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "east": "true"
+      },
+      "apply": {
+        "model": "rootech:block/copper_wire_insulated_arm",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "west": "true"
+      },
+      "apply": {
+        "model": "rootech:block/copper_wire_insulated_arm",
+        "x": 90,
+        "y": 270
+      }
+    }
+  ]
+}

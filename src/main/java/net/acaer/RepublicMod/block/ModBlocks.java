@@ -72,6 +72,22 @@ public class ModBlocks {
     public static final DeferredBlock<MachineBlock> MACHINE_BLOCK =
             registerBlock("machine_block", MachineBlock::new, ModBlocks::metalProperties);
 
+    public static final DeferredBlock<CopperWireBlock> COPPER_WIRE =
+            registerBlock("copper_wire",
+                    properties -> new CopperWireBlock(properties, 2.0),
+                    () -> BlockBehaviour.Properties.of()
+                            .strength(0.5f)
+                            .sound(SoundType.COPPER)
+                            .noOcclusion());
+
+    public static final DeferredBlock<CopperWireBlock> COPPER_WIRE_INSULATED =
+            registerBlock("copper_wire_insulated",
+                    properties -> new CopperWireBlock(properties, 3.0),
+                    () -> BlockBehaviour.Properties.of()
+                            .strength(0.5f)
+                            .sound(SoundType.COPPER)
+                            .noOcclusion());
+
     private static <T extends Block> DeferredBlock<T> registerBlock(
             String name,
             Function<BlockBehaviour.Properties, T> factory,
