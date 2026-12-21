@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "rootech:block/rubber_log",
+    "down": "rootech:block/rubber_log_top",
+    "up": "rootech:block/rubber_log_top",
+    "north": "rootech:block/rubber_log_deposit",
+    "south": "rootech:block/rubber_log",
+    "east": "rootech:block/rubber_log",
+    "west": "rootech:block/rubber_log"
+  }
+}

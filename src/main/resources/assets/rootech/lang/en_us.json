@@ -38,6 +38,10 @@
   "block.rootech.raw_tin_block": "Block of Raw Tin",
   "block.rootech.raw_bauxite_block": "Block of Raw Bauxite",
 
+  "block.rootech.rubber_log": "Rubber Log",
+  "block.rootech.rubber_planks": "Rubber Planks",
+  "block.rootech.rubber_leaves": "Rubber Leaves",
+
   "block.rootech.iron_furnace": "Iron Furnace",
   "block.rootech.macerator": "Macerator",
   "block.rootech.machine_block": "Machine Block"

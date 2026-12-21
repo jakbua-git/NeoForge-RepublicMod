@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "axis=y,deposit=normal": {"model": "rootech:block/rubber_log"},
+    "axis=x,deposit=normal": {"model": "rootech:block/rubber_log", "x": 90, "y": 90},
+    "axis=z,deposit=normal": {"model": "rootech:block/rubber_log", "x": 90},
+
+    "axis=y,deposit=full,facing=north": {"model": "rootech:block/rubber_log_deposit"},
+    "axis=y,deposit=full,facing=east": {"model": "rootech:block/rubber_log_deposit", "y": 90},
+    "axis=y,deposit=full,facing=south": {"model": "rootech:block/rubber_log_deposit", "y": 180},
+    "axis=y,deposit=full,facing=west": {"model": "rootech:block/rubber_log_deposit", "y": 270},
+
+    "axis=y,deposit=harvested,facing=north": {"model": "rootech:block/rubber_log_deposit_harvested"},
+    "axis=y,deposit=harvested,facing=east": {"model": "rootech:block/rubber_log_deposit_harvested", "y": 90},
+    "axis=y,deposit=harvested,facing=south": {"model": "rootech:block/rubber_log_deposit_harvested", "y": 180},
+    "axis=y,deposit=harvested,facing=west": {"model": "rootech:block/rubber_log_deposit_harvested", "y": 270},
+
+    "axis=x,deposit=full": {"model": "rootech:block/rubber_log", "x": 90, "y": 90},
+    "axis=z,deposit=full": {"model": "rootech:block/rubber_log", "x": 90},
+    "axis=x,deposit=harvested": {"model": "rootech:block/rubber_log", "x": 90, "y": 90},
+    "axis=z,deposit=harvested": {"model": "rootech:block/rubber_log", "x": 90}
+  }
+}

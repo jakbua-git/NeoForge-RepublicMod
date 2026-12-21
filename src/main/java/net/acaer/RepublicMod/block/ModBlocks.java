@@ -12,7 +12,8 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
-
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.TintedParticleLeavesBlock;
 import java.util.function.Function;
 import java.util.function.Supplier;
 
@@ -31,6 +32,19 @@ public class ModBlocks {
     public static final DeferredBlock<Block> ALUMINIUM_BLOCK = registerBlock("aluminium_block", Block::new, ModBlocks::metalProperties);
     public static final DeferredBlock<Block> RAW_TIN_BLOCK = registerBlock("raw_tin_block", Block::new, ModBlocks::metalProperties);
     public static final DeferredBlock<Block> RAW_BAUXITE_BLOCK = registerBlock("raw_bauxite_block", Block::new, ModBlocks::metalProperties);
+
+    public static final DeferredBlock<RubberLogBlock> RUBBER_LOG =
+            registerBlock("rubber_log", RubberLogBlock::new,
+                    () -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG));
+
+    public static final DeferredBlock<Block> RUBBER_PLANKS =
+            registerBlock("rubber_planks", Block::new,
+                    () -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS));
+
+    public static final DeferredBlock<TintedParticleLeavesBlock> RUBBER_LEAVES =
+            registerBlock("rubber_leaves",
+                    properties -> new TintedParticleLeavesBlock(0.01F, properties),
+                    () -> BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LEAVES));
 
     public static final DeferredBlock<Block> TIN_ORE = registerBlock("tin_ore",
                 properties -> new DropExperienceBlock(ConstantInt.of(0), properties),

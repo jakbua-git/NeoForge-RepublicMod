@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["rootech:rubber_log"],
+  "result": {
+    "id": "rootech:rubber_planks",
+    "count": 4
+  }
+}
