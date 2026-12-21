@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["rootech:aluminium_ingot"],
+  "result": {
+    "id": "rootech:aluminium_nugget",
+    "count": 9
+  }
+}

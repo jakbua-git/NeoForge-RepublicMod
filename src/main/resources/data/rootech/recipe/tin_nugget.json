@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["rootech:tin_ingot"],
+  "result": {
+    "id": "rootech:tin_nugget",
+    "count": 9
+  }
+}

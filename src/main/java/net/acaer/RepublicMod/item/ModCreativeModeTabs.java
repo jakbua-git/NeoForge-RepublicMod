@@ -54,6 +54,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.IRON_FURNACE);
                         output.accept(ModBlocks.MACERATOR);
                         output.accept(ModBlocks.MACHINE_BLOCK);
+                        output.accept(ModBlocks.RAW_TIN_BLOCK);
+                        output.accept(ModBlocks.RAW_BAUXITE_BLOCK);
                     }).build());
 
     public static void register(IEventBus eventBus) {

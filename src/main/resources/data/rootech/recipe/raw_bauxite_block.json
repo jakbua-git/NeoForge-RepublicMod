@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BBB",
+    "BBB",
+    "BBB"
+  ],
+  "key": {
+    "B": "rootech:bauxite_clump"
+  },
+  "result": {
+    "id": "rootech:raw_bauxite_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["rootech:steel_ingot"],
+  "result": {
+    "id": "rootech:steel_nugget",
+    "count": 9
+  }
+}

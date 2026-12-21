@@ -22,8 +22,11 @@
   "item.rootech.iron_dust": "Iron Dust",
   "item.rootech.gold_dust": "Gold Dust",
   "item.rootech.copper_dust": "Copper Dust",
+  "item.rootech.tin_nugget": "Tin Nugget",
   "item.rootech.tin_dust": "Tin Dust",
   "item.rootech.tin_ingot": "Tin Ingot",
+  "item.rootech.tin_raw": "Raw Tin",
+  "item.rootech.steel_nugget": "Steel Nugget",
   "item.rootech.steel_dust": "Steel Dust",
   "item.rootech.steel_ingot": "Steel Ingot",
 
@@ -32,6 +35,8 @@
   "block.rootech.tin_block": "Block of Tin",
   "block.rootech.steel_block": "Block of Steel",
   "block.rootech.aluminium_block": "Block of Aluminium",
+  "block.rootech.raw_tin_block": "Block of Raw Tin",
+  "block.rootech.raw_bauxite_block": "Block of Raw Bauxite",
 
   "block.rootech.iron_furnace": "Iron Furnace",
   "block.rootech.macerator": "Macerator",

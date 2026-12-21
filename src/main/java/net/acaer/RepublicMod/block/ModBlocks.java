@@ -29,6 +29,8 @@ public class ModBlocks {
     public static final DeferredBlock<Block> STEEL_BLOCK = registerBlock("steel_block", Block::new, ModBlocks::metalProperties);
     public static final DeferredBlock<Block> TIN_BLOCK = registerBlock("tin_block", Block::new, ModBlocks::metalProperties);
     public static final DeferredBlock<Block> ALUMINIUM_BLOCK = registerBlock("aluminium_block", Block::new, ModBlocks::metalProperties);
+    public static final DeferredBlock<Block> RAW_TIN_BLOCK = registerBlock("raw_tin_block", Block::new, ModBlocks::metalProperties);
+    public static final DeferredBlock<Block> RAW_BAUXITE_BLOCK = registerBlock("raw_bauxite_block", Block::new, ModBlocks::metalProperties);
 
     public static final DeferredBlock<Block> TIN_ORE = registerBlock("tin_ore",
                 properties -> new DropExperienceBlock(ConstantInt.of(0), properties),
