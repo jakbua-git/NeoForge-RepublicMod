@@ -38,10 +38,6 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.ALUMINIUM_INGOT);
                         output.accept(ModItems.STEEL_INGOT);
                         output.accept(ModItems.TIN_INGOT);
-
-                        output.accept(ModBlocks.RUBBER_PLANKS);
-                        output.accept(ModBlocks.RUBBER_LOG);
-                        output.accept(ModBlocks.RUBBER_LEAVES);
                     }).build());
 
     public static final Supplier<CreativeModeTab> ROOTECH_BLOCK_TAB = CREATIVE_MODE_TAB.register("rootech_blocks_tab",
@@ -60,6 +56,9 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.MACHINE_BLOCK);
                         output.accept(ModBlocks.RAW_TIN_BLOCK);
                         output.accept(ModBlocks.RAW_BAUXITE_BLOCK);
+                        output.accept(ModBlocks.RUBBER_PLANKS);
+                        output.accept(ModBlocks.RUBBER_LOG);
+                        output.accept(ModBlocks.RUBBER_LEAVES);
                     }).build());
 
     public static void register(IEventBus eventBus) {
