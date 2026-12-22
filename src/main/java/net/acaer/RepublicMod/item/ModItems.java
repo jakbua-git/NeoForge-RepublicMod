@@ -17,6 +17,7 @@ public class ModItems {
     public static final DeferredItem<Item> BAUXITE_CLUMP = registerItem("bauxite_clump");
     public static final DeferredItem<Item> BAUXITE_DUST = registerItem("bauxite_dust");
 
+    public static final DeferredItem<Item> RUBBER = registerItem("rubber");
 
     public static final DeferredItem<Item> ALUMINIUM_NUGGET = registerItem("aluminium_nugget");
     public static final DeferredItem<Item> ALUMINIUM_DUST = registerItem("aluminium_dust");

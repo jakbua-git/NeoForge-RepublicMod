@@ -39,6 +39,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.STEEL_INGOT);
                         output.accept(ModItems.TIN_INGOT);
 
+                        output.accept(ModItems.RUBBER);
+
                         output.accept(ModBlocks.COPPER_WIRE);
                         output.accept(ModBlocks.COPPER_WIRE_INSULATED);
                     }).build());
